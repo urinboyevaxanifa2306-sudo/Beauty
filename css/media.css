@@ -1,0 +1,81 @@
+@media(max-width: 1024px) {
+    .info__content {
+        display: flex;
+        justify-content: space-between;
+        gap: 35px;
+        flex-wrap: wrap;
+    }
+
+    .info__card {
+        width: 48%;
+        background: var(--white);
+        text-align: center;
+        padding: -7px;
+    }
+}
+
+@media(max-width: 768px) {
+    .call- {
+        margin-left: 18px;
+        padding: 8px 18px;
+        border: 2px solid var(--accent);
+        color: #000;
+        font-size: 14px;
+    }
+
+    .call {
+        font-size: 14px;
+    }
+
+    .zakaz__logo {
+        margin-right: 11px;
+        width: 60px;
+        height: 60px;
+    }
+
+    .zakaz__title {
+        font-size: 28px;
+    }
+
+    .srch {
+        padding: 2px 0px;
+        border-radius: 40px;
+    }
+
+    .search {
+        top: 5px;
+        left: 7px;
+        font-size: 13px;
+    }
+
+    .header__nav {
+        padding: 24px 0;
+    }
+
+    .nav__list {
+        column-gap: 35px;
+    }
+
+    .info__card {
+        width: 47%;
+    }
+
+    .row__card {
+        width: 145px;
+    }
+
+    .row__callme {
+        margin-left: 0;
+    }
+
+    .row__card-3 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        row-gap: 10px;
+    }
+    
+    .row__txt {
+        font-size: 19px;
+    }
+}
